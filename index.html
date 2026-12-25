@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Таро: подсказки</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Таро">
+<meta name="theme-color" content="#14181b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="icon" href="img/icon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="home"></main>
+<main id="card" hidden>
+  <div class="face"><img id="pic" alt=""></div>
+  <h1 id="name"></h1>
+  <dl>
+    <div><dt>В любви</dt><dd id="love"></dd></div>
+    <div><dt>Деньги</dt><dd id="money"></dd></div>
+    <div><dt>В работе</dt><dd id="work"></dd></div>
+    <div><dt>Срок</dt><dd id="term"></dd></div>
+  </dl>
+  <button id="back" type="button" aria-label="Все карты">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 4.5l8 7V20h-5.5v-5h-5v5H4z"/></svg>
+  </button>
+</main>
+<script src="cards.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
